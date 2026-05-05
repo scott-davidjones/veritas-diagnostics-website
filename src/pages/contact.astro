@@ -1,0 +1,59 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Contact Us | Veritas Diagnostics">
+	<section class="py-20 bg-gray-50">
+		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+			<div class="text-center mb-16">
+				<h1 class="text-4xl font-extrabold tracking-tight text-gray-900 sm:text-5xl">Contact Us</h1>
+				<p class="mt-4 text-xl text-gray-600">Have questions or want to work with us? Get in touch.</p>
+			</div>
+
+			<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+				<div>
+					<h2 class="text-2xl font-bold text-gray-900 mb-6">Get in Touch</h2>
+					<p class="text-lg text-gray-600 mb-8">
+						Whether you are an individual interested in our services, a business looking for occupational health solutions, or a healthcare professional seeking CPD, we would love to hear from you.
+					</p>
+
+					<div class="space-y-6">
+						<div>
+							<h3 class="font-semibold text-gray-900">Email Inquiries</h3>
+							<p class="text-gray-600">info@veritasdiagnostics.com</p>
+						</div>
+						<div>
+							<h3 class="font-semibold text-gray-900">General Inquiries</h3>
+							<p class="text-gray-600">Please reach out via our contact form or email for all other queries.</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+					<h2 class="text-xl font-bold text-gray-900 mb-6">Send a Message</h2>
+					<form action="#" method="POST" class="space-y-4">
+						<div>
+							<label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+							<input type="text" id="name" name="name" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 sm:text-sm" />
+						</div>
+						<div>
+							<label for="email" class="block text-sm font-label text-gray-700">Email Address</label>
+							<input type="email" id="email" name="email" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 sm:text-sm" />
+						</div>
+						<div>
+							<label for="subject" class="block text-sm font-medium text-gray-700">Subject</label>
+							<input type="text" id="subject" name="subject" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 sm:text-sm" />
+						</div>
+						<div>
+							<label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+							<textarea id="message" name="message" rows="4" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 sm:text-sm"></textarea>
+						</div>
+						<button type="submit" class="w-full bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-500 transition-colors font-semibold">
+							Send Message
+						</button>
+					</form>
+				</div>
+			</div>
+		</div>
+	</section>
+</Layout>
